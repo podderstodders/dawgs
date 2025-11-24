@@ -1,0 +1,207 @@
+
+.app {
+  min-height: 100vh;
+  background-color: #ccc;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header, .app-footer {
+  padding: 1rem;
+  background-color: aliceblue;
+}
+
+.app-main {
+  flex: 1;
+
+}
+
+.main-rhs {
+  padding: 1.5rem 1rem;
+  border: 2px solid black;
+  display: flex;
+  background-color: rgb(249, 249, 249);
+}
+
+.main-lhs {
+  padding: 0.5rem 1rem;
+  border: 2px solid red;
+  display: flex;
+}
+
+.lhs-accord {
+  flex: 1;
+}
+
+.lhs-accord--form {
+  flex: 1;
+
+}
+
+.accordform {
+  margin-top: 1rem;
+  border: 1px solid black;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.5rem;
+}
+
+.form-row {
+  border: 1px solid black;
+  border-radius: 3px;
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.form-row div {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.form-row div > * {
+  flex: 1;
+}
+
+.form-row div label {
+  word-break: keep-all;
+  
+}
+
+@media(min-width: 1050px){
+  .form-row div {
+    flex-wrap: nowrap;
+  }
+}
+.form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.accord-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accord-title, .accord-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.rhs-builder {
+  flex: 1;
+  border: 1px solid rgba(0, 0, 0, 0.152);
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.064) 0px 3px 8px;
+}
+.accord-item {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.393);
+  cursor:pointer;
+  padding:1rem;
+}
+
+.accord-item:hover .accord-title-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+
+.accord-item:hover .accord-title .accord-title-svg .svgicon0001xyz {
+   fill: #43AA8B;
+}
+
+.accord-item:hover .accord-actions .svgicon0002xyz {
+  fill: #43AA8B;
+  background-color: #43AA8B;
+}
+
+.accord-actions button {
+
+  outline: none;
+}
+
+@media(min-width: 1050px){
+
+  .app-main {
+    display: flex;
+
+  }
+  .main-lhs {
+    flex: 2;
+  }
+
+  .main-rhs {
+    flex: 1.5;
+  }
+  
+}
+
+
+.accordion .item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.accordion input {
+  display: none; /* hide checkbox */
+}
+
+.title {
+  display: block;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Hide content by default */
+.accord-block {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+/* When checkbox is checked → show content */
+
+.yesopen ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.yesopen ul li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid black;
+}
+.yesopen{
+
+  max-height:150px; /* large enough to show full content */
+  overflow-y: scroll;
+}
+.openempty {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.openempty p {
+  font-weight: 600;
+}
+
+.flexed {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.openemptybtn {
+  margin-top: 0.5rem;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+}
