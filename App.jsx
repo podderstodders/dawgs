@@ -34,14 +34,14 @@ const AccordContainer = () => {
 
   return (
     <div className="lhs-accord">
-      {/* {
+      {
         edit 
         ?
         <AccordEditForm />
         : 
-        paths.map( (p, i) => <AccordItem title={p} key={i}/>)
-      } */}
-      <AccordEditForm />
+        paths.map( (p, i) => <AccordItem title={p} key={i} clickhandler={() => setEdit(true)}/>)
+      }
+     
     </div>
   )
 }
@@ -50,32 +50,35 @@ const AccordEditForm = () => {
 
   return (
     <>
-      <h2>Add Information</h2>
+      <h3>Add Information</h3>
       <form className='accordform'>
         <div className="form-row">
-          <div>
-            <label htmlFor="">First Name</label>
+          <div className="form-item">
+            
             <input type="text" name="" id="" />
+            <label htmlFor="">First Name</label>
           </div>
-          <div>
-            <label htmlFor="">First Name</label>
+           <div className="form-item">
+            
             <input type="text" name="" id="" />
+            <label htmlFor="">First Name</label>
           </div>
-          <div>
-            <label htmlFor="">First Name</label>
+           <div className="form-item">
+            
             <input type="text" name="" id="" />
+            <label htmlFor="">First Name</label>
           </div>
         </div>
         <div className="form-row">
-          <div>
+           <div className="form-item">
             <label htmlFor="">First Name</label>
             <input type="text" name="" id="" />
           </div>
-          <div>
+           <div className="form-item">
             <label htmlFor="">First Name</label>
             <input type="text" name="" id="" />
           </div>
-          <div>
+           <div className="form-item">
             <label htmlFor="">First Name</label>
             <input type="text" name="" id="" />
           </div>
@@ -103,7 +106,7 @@ const AccordItemEmpty = () => {
   )
 }
 
-const AccordItem = ({title, key}) => {
+const AccordItem = ({title, key, clickhandler}) => {
   const [open, setopen] = useState(false);
   return (
     <div className="accord-container" key={key}>
@@ -114,7 +117,7 @@ const AccordItem = ({title, key}) => {
             </div>
             <div className="accord-title-text">{title}</div>
         </div>
-        <div className="accord-actions">
+        <div className="accord-actions" onClick={clickhandler}>
           <SVGIcon0002/>
         </div>
       </div>
